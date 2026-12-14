@@ -1,6 +1,6 @@
 <div align="center">
 
-[![QuantSphere Terminal — live implied volatility surface, Kalman filtering, Markowitz frontier](assets/hero.gif)](https://github.com/GeneralTradingSarl/quantsphere-terminal)
+[![QuantSphere Terminal: live implied volatility surface, Kalman filtering, Markowitz frontier](assets/hero.gif)](https://github.com/GeneralTradingSarl/quantsphere-terminal)
 
 <sub>Real frames from <a href="https://github.com/GeneralTradingSarl/quantsphere-terminal">QuantSphere Terminal</a>. Every figure shown is read off the running app.</sub>
 
@@ -12,13 +12,16 @@ https://github.com/user-attachments/assets/6df2443f-786e-4214-8a00-23146b106845
 
 **I build systems that run unattended.**
 
-Execution engines, market makers, automation pipelines: software where a retry that
-duplicates an order, a webhook processed twice, or a token that expired at 3am costs real
-money.
+AI agents and automation, MetaTrader Expert Advisors and indicators, quantitative trading
+systems, and production websites: software where a retry that duplicates an order, a webhook
+processed twice, or a token that expired at 3am costs real money.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ismael-portfolio-liard.vercel.app/en)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01498331f7c7800fc0)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:general.trading.bot.2025@gmail.com)
+
+
+**[AI & automation](#ai-agents-and-automation) · [MetaTrader](#metatrader-expert-advisors-and-indicators) · [Quant systems](#quantitative-trading-systems) · [Websites & products](#websites-and-products)**
 
 </div>
 
@@ -26,29 +29,66 @@ money.
 
 ## Ask me anything, literally
 
-Two ways to get an answer without waiting for me to wake up:
-
 [![Ask on GitHub](https://img.shields.io/badge/Ask%20here-open%20an%20issue-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GeneralTradingSarl/GeneralTradingSarl/issues/new?title=Question&body=Ask%20anything%20about%20the%20work%20listed%20on%20this%20profile.)
 [![Ask on the site](https://img.shields.io/badge/Or%20on%20the%20site-live%20assistant-D4AF37?style=for-the-badge&logo=vercel&logoColor=white)](https://ismael-portfolio-liard.vercel.app/en)
 
-Open an issue and an assistant answers in the thread, in your language. It is
-handed this README as its only source of facts and is not allowed past it: ask
-for an hourly rate, a named client or a trading performance figure and it will
-tell you it does not have that rather than produce one. Clients under a
-confidentiality agreement stay unnamed. I read every thread myself.
-
-The same assistant sits on the portfolio, where it also knows the private
-client work, the figures behind each build and the starting prices.
+Open an issue and an assistant answers in the thread, in your language. It is handed this
+README as its only source of facts: ask for an hourly rate, a named client or a trading
+performance figure and it will tell you it does not have that rather than produce one. I read
+every thread myself.
 
 ---
 
-## Flagship work
+## AI agents and automation
 
-Five systems built end to end, each readable in full. The test counts are what the suites
-actually run, and CI runs them on every push.
+| Project | What it is | Proof |
+|---|---|---|
+| [**OmniMail MCP**](https://github.com/GeneralTradingSarl/OmniMail-mcp) | Open source **MCP server** that gives Claude and other AI agents one secure inbox across every email account: unified search, triage, follow-up tracking, safe reply drafts. Local-first, encrypted. | 21 MCP tools, 37 tests, CI on Linux, Windows and macOS. Published on [npm](https://www.npmjs.com/package/omnimail-mcp) and the official MCP Registry |
+| [**quant-mcp**](https://github.com/GeneralTradingSarl/QUANT-MCP) | **MCP server** giving an agent typed market data, indicators, backtesting and position sizing. Bounded responses, recoverable errors, read-only by design. | 24 tests, including a real MCP client driving a real handshake |
+| [**Cascade**](https://github.com/GeneralTradingSarl/Cascade) | **Instagram to WhatsApp pipeline** on the official APIs: idempotent publishing, webhook lead capture and scoring, outreach gated by consent and the 24 hour service window. | 64 tests with no credentials needed, three importable **n8n** workflows |
+| [**Le Fil d'Exécution**](https://github.com/GeneralTradingSarl/le-fil-d-execution) | Handbook (French, 104 pages): designing, operating and governing automated workflows with n8n, from prototype to a system you can invoice for. | 23 chapters, six case studies, free PDF |
+| [**claude-code-vs-codex-cli-guide**](https://github.com/GeneralTradingSarl/claude-code-vs-codex-cli-guide) | Command reference and comparison of two AI coding agents in the terminal. | English and French PDFs |
+| [**computer_Agent**](https://github.com/GeneralTradingSarl/computer_Agent) | Integration layer that wires the open source Agent S computer-use framework (Simular AI) to trading and automation use cases. | Upstream credited in the README |
+
+## MetaTrader: Expert Advisors and indicators
+
+| Project | What it is |
+|---|---|
+| [**Smart Money Concepts for MT5**](https://github.com/GeneralTradingSarl/Smart-Money-Concepts) | MQL5 port of LuxAlgo's Smart Money Concepts indicator for MetaTrader 5: BOS, CHoCH, order blocks, fair value gaps, equal highs and lows, premium and discount zones. Free `.ex5` and full `.mq5` source, released under the original's CC BY-NC-SA 4.0 licence with credit to LuxAlgo |
+| [**Sierra Chart studies & robots**](https://github.com/GeneralTradingSarl/SIERRACHART) | C++ (ACSIL) studies and automated trading systems for Sierra Chart: volume delta, footprint and TPO layouts, a robot with built-in risk limits |
+| [**Order blocks + AO divergence strategy**](https://github.com/GeneralTradingSarl/60_Percents_Profitable_Pinescript_strategy) | Pine Script strategy combining fractal order blocks with Awesome Oscillator divergences, with risk-based position sizing |
+
+**Curated archives.** Thousands of open source MetaTrader programs, organised one folder per
+program and documented, kept as a free reference for traders and developers. Third-party
+work, not mine:
+[MT5 Expert Advisors](https://github.com/GeneralTradingSarl/expert-mt5) ·
+[MT4 Expert Advisors](https://github.com/GeneralTradingSarl/mql4_experts) ·
+[MQL5 scripts](https://github.com/GeneralTradingSarl/-mql5_scripts) ·
+[MQL4 scripts](https://github.com/GeneralTradingSarl/mql4_scripts) ·
+MQL5 indicators [1](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1) [2](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part2) [3](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part3) [4](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part4) ·
+MQL4 indicators [1](https://github.com/GeneralTradingSarl/mql4_indicators_part1) [2](https://github.com/GeneralTradingSarl/mql4_indicators_part2) [3](https://github.com/GeneralTradingSarl/mql4_indicators_part3)
+
+**Built to order:** Expert Advisors built or fixed, indicators ported from MQL4 to MQL5 or from
+Pine Script to MQL5, Telegram signal bots, trade copiers. Full source code delivered.
+
+## Quantitative trading systems
 
 <table>
 <tr>
+<td width="33%" valign="top">
+
+### [QuantSphere Terminal](https://github.com/GeneralTradingSarl/quantsphere-terminal)
+
+An **institutional quantitative terminal**: C++20 numerical core with an API-identical NumPy
+fallback, options pricing (Black-Scholes, Heston, Merton, Monte Carlo, Crank-Nicolson PDE
+with PSOR), Kalman filtering, GARCH forecasting, walk-forward optimisation.
+
+**88 verification checks**: closed-form parity, Monte Carlo within standard error, native and
+fallback agreeing to 1e-14.
+
+`C++20` `pybind11` `Python` `Streamlit`
+
+</td>
 <td width="33%" valign="top">
 
 ### [QuantSwap](https://github.com/GeneralTradingSarl/QuantSwap)
@@ -71,78 +111,28 @@ invariant runs asserting that k never decreases.
 
 [![CI](https://github.com/GeneralTradingSarl/sluice/actions/workflows/ci.yml/badge.svg)](https://github.com/GeneralTradingSarl/sluice/actions/workflows/ci.yml)
 
-A **streaming data pipeline** written from the log up: segmented append-only files with
-CRC-checked records and crash recovery, credit-based backpressure, idempotent producers, and
-exactly-once materialisation into a time-series store.
+A **streaming data pipeline** for market data, written from the log up: segmented
+append-only files with CRC-checked records and crash recovery, credit-based backpressure,
+idempotent producers, exactly-once materialisation into a time-series store.
 
 **35 tests** over the failure modes, and a benchmark that publishes the durability trade-off
-in numbers rather than adjectives.
+in numbers.
 
 `TypeScript` `Node 22` `SQLite`
 
 </td>
-<td width="33%" valign="top">
-
-### [quant-mcp](https://github.com/GeneralTradingSarl/quant-mcp)
-
-[![CI](https://github.com/GeneralTradingSarl/quant-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/GeneralTradingSarl/quant-mcp/actions/workflows/ci.yml)
-
-A **Model Context Protocol server** giving an agent typed market data, indicators,
-backtesting and position sizing. Bounded responses, errors a model can recover from, and
-execution assumptions returned with every backtest.
-
-**24 tests**, including a real MCP client driving a real handshake. Read-only by design.
-
-`MCP` `TypeScript` `Zod`
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### [Cascade](https://github.com/GeneralTradingSarl/Cascade)
-
-[![CI](https://github.com/GeneralTradingSarl/Cascade/actions/workflows/ci.yml/badge.svg)](https://github.com/GeneralTradingSarl/Cascade/actions/workflows/ci.yml)
-
-An **Instagram to WhatsApp pipeline** on the official APIs: idempotent publishing with media
-container polling, webhook lead capture and scoring, outreach gated by consent and the
-WhatsApp 24 hour service window.
-
-**64 tests**, none of which need credentials. Three importable n8n workflows.
-
-`TypeScript` `Graph API` `WhatsApp Cloud API` `n8n`
-
-</td>
-<td width="33%" valign="top">
-
-### [QuantSphere Terminal](https://github.com/GeneralTradingSarl/quantsphere-terminal)
-
-An **institutional quantitative terminal**: C++20 numerical core with an API-identical NumPy
-fallback, options pricing (Black-Scholes, Heston, Merton, Monte Carlo, Crank-Nicolson PDE
-with PSOR), Kalman filtering, GARCH forecasting, walk-forward optimisation.
-
-**88 verification checks**: closed-form parity, Monte Carlo within standard error, native and
-fallback agreeing to 1e-14.
-
-`C++20` `pybind11` `Python` `Streamlit`
-
-</td>
-<td width="33%" valign="top">
-
-### What they have in common
-
-External systems that fail, retries that must not duplicate, and state that has to survive a
-crash. Different domains, one discipline.
-
-Every one of them runs from a clean clone with `npm install` or `pip install -r`, and every
-test suite finishes in seconds without a container, a cloud account or an API key.
-
-That is deliberate: a reviewer who has to provision infrastructure to see your work does not
-see your work.
-
-</td>
 </tr>
 </table>
+
+## Websites and products
+
+| Project | What it is | State |
+|---|---|---|
+| [**Plot Passport**](https://github.com/GeneralTradingSarl/plot-passport) | Offline-first web app that lets farmers map their plots, have neighbours confirm the boundary, keep a signed history and export files for the EU deforestation regulation (EUDR). | [Live](https://generaltradingsarl.github.io/plot-passport/), open source (MIT), 43 checks from the EU's published GeoJSON rules |
+| [**Portfolio**](https://ismael-portfolio-liard.vercel.app/en) | Bilingual Next.js portfolio with marketplace, blog, live market widgets and an assistant. | Live |
+| [**The Money Path**](https://github.com/GeneralTradingSarl/the-money-path) | 126 page handbook on designing, securing and auditing a Stripe integration, with a reference implementation in TypeScript and PostgreSQL. | Free PDF |
+
+Client sites in production, such as Praxis Academy and Aptus, are listed under [Shipped for clients](#shipped-for-clients).
 
 ---
 
@@ -184,46 +174,12 @@ screenshot and no link.
 
 ---
 
-## What I work on
+## What they have in common
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Automation & integration**
-
-Workflow and API automation, n8n orchestration, webhook infrastructure with signature
-verification and idempotency, durable job queues with dead letters, Docker deployment, CI/CD.
-
-</td>
-<td width="50%" valign="top">
-
-**AI & intelligent agents**
-
-LLM integration and tool use, multi-agent and computer-use systems, retrieval and research
-pipelines, natural language automation wired into real systems rather than into demos.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Data engineering & analytics**
-
-ETL and on-chain event indexing, structured extraction, time-series storage, dashboards and
-performance analytics, SQL and NoSQL schema design, real-time monitoring.
-
-</td>
-<td width="50%" valign="top">
-
-**Quantitative & algorithmic trading**
-
-Expert Advisors and indicators for MetaTrader 4/5, Smart Money Concepts, derivative pricing,
-volatility modelling, backtesting with honest execution assumptions, risk management.
-
-</td>
-</tr>
-</table>
+External systems that fail, retries that must not duplicate, and state that has to survive a
+crash. Different domains, one discipline. Every open repository above runs from a clean clone
+with `npm install` or `pip install -r`, and every test suite finishes in seconds without a
+container, a cloud account or an API key.
 
 ## Stack
 
@@ -235,30 +191,6 @@ volatility modelling, backtesting with honest execution assumptions, risk manage
 
 </div>
 
-## Writing
-
-### [The Money Path](https://github.com/GeneralTradingSarl/the-money-path)
-
-A 126 page handbook on designing, securing and auditing a Stripe integration that deserves to run in production. 18 chapters, a reference implementation in TypeScript and PostgreSQL, and a 72 point grid for reviewing an integration you did not write. Free PDF.
-
-`Stripe` `PCI DSS 4.0.1` `SCA and 3D Secure` `webhooks` `idempotency` `disputes` `Connect`
-
-### [Le Fil d'Exécution](https://github.com/GeneralTradingSarl/le-fil-d-execution)
-
-A second handbook, 104 pages, in French: designing, operating and governing automated workflows with n8n, from a laptop prototype to a system you can invoice a client for. Twenty-three chapters and six case studies. An English edition is in preparation.
-
-`n8n` `idempotence` `queue mode` `observability` `agents` `governance`
-
-## Other repositories
-
-| Repository | What it is |
-|---|---|
-| [ismael-portfolio](https://ismael-portfolio-liard.vercel.app/en) | Bilingual Next.js portfolio: marketplace, blog, live market widgets, full structured data |
-| [Smart-Money-Concepts](https://github.com/GeneralTradingSarl/Smart-Money-Concepts) | MetaTrader 5 indicator: order blocks, liquidity zones, market structure, fair value gaps |
-| [computer_Agent](https://github.com/GeneralTradingSarl/computer_Agent) | Computer-use automation experiments on the Agent S framework, with MetaTrader integration |
-| [claude-code-vs-codex-cli-guide](https://github.com/GeneralTradingSarl/claude-code-vs-codex-cli-guide) | Bilingual field guide comparing two AI coding command line tools |
-| [mql4_experts](https://github.com/GeneralTradingSarl/mql4_experts) · [expert-mt5](https://github.com/GeneralTradingSarl/expert-mt5) · [mql5 indicators](https://github.com/GeneralTradingSarl?tab=repositories&q=mql) | Curated archives of open-source MetaTrader code, kept for reference. Third-party work, not mine |
-
 <div align="center">
 
 <sub>5+ years shipping production software · Benin · remote worldwide · French and English</sub>
@@ -267,10 +199,10 @@ A second handbook, 104 pages, in French: designing, operating and governing auto
 
 ## Working together
 
-Available for **automation, integration, data and trading systems** work.
+Available for **AI and automation, MetaTrader, quantitative trading and web** projects.
 
-The fastest way to judge whether I am the right hire: pick any file linked in the table above
-and ask me about it on a call.
+The fastest way to judge whether I am the right hire: pick any file linked above and ask me
+about it on a call.
 
 [Upwork](https://www.upwork.com/freelancers/~01498331f7c7800fc0) ·
 [Portfolio](https://ismael-portfolio-liard.vercel.app/en) ·
