@@ -63,7 +63,7 @@ program and documented, kept as a free reference for traders and developers. Thi
 work, not mine:
 [MT5 Expert Advisors](https://github.com/GeneralTradingSarl/expert-mt5) ·
 [MT4 Expert Advisors](https://github.com/GeneralTradingSarl/mql4_experts) ·
-[MQL5 scripts](https://github.com/GeneralTradingSarl/-mql5_scripts) ·
+[MQL5 scripts](https://github.com/GeneralTradingSarl/mql5_scripts) ·
 [MQL4 scripts](https://github.com/GeneralTradingSarl/mql4_scripts) ·
 MQL5 indicators [1](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part1) [2](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part2) [3](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part3) [4](https://github.com/GeneralTradingSarl/mql5_indicators_mt5_part4) ·
 MQL4 indicators [1](https://github.com/GeneralTradingSarl/mql4_indicators_part1) [2](https://github.com/GeneralTradingSarl/mql4_indicators_part2) [3](https://github.com/GeneralTradingSarl/mql4_indicators_part3)
