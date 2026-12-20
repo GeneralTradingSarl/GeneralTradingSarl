@@ -6,7 +6,7 @@
 
 Freelance engineer since 2023, in Benin, working remotely worldwide in English and French.
 
-**[Email me](mailto:general.trading.bot.2025@gmail.com)** · **[Hire me on Upwork](https://www.upwork.com/freelancers/~01498331f7c7800fc0)** · **[LinkedIn](https://www.linkedin.com/in/ismaelladjohounlou)** · **[Portfolio](https://ismael-portfolio-liard.vercel.app/en)**
+**[Watch the 50 second film](https://www.youtube.com/watch?v=JsaRuXOcyl0)** · **[Email me](mailto:general.trading.bot.2025@gmail.com)** · **[Hire me on Upwork](https://www.upwork.com/freelancers/~01498331f7c7800fc0)** · **[LinkedIn](https://www.linkedin.com/in/ismaelladjohounlou)** · **[Portfolio](https://ismael-portfolio-liard.vercel.app/en)**
 
 ## What can I take off your hands?
 
@@ -15,6 +15,7 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 | Customers write in the evening and nobody answers before morning | An answer in seconds, and the visit booked at a time your team can reach | [Visitward](https://visitward.vercel.app) |
 | You sort the bank statement line by line to see who paid | Payments matched to invoices, and polite reminders you approve | [Everpaid](https://github.com/GeneralTradingSarl/everpaid) |
 | Your online shop must take Stripe, mobile money, or both | One checkout, with escrow and disputes when you need them | [Kolaroute](https://kolaroute.vercel.app/connexion#demo) |
+| Two people on your team are planning two different times | Both sentences side by side, one decision, one plan everyone confirms | [Everagree](https://github.com/GeneralTradingSarl/everagree) |
 | You want Claude or another AI to work with your tools, safely | An MCP server with limits written in code, not in a prompt | [OmniMail](https://github.com/GeneralTradingSarl/OmniMail-mcp) |
 | You have a trading idea and need it to run by itself | An Expert Advisor, an indicator or a bot, with its source code | [Trading work](#trading-and-quantitative-systems) |
 
@@ -33,9 +34,13 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 <td valign="top"><a href="https://generaltradingsarl.github.io/plot-passport/"><img src="assets/plot-passport.webp" width="100%" alt="Plot Passport: the plot record farmers keep, and the EU accepts"></a><br>Offline app to map farm plots and export files for the EU deforestation rules, with 43 checks from the EU's published format. Free, MIT. <b><a href="https://generaltradingsarl.github.io/plot-passport/">Open the app</a></b></td>
 <td valign="top"><a href="https://github.com/GeneralTradingSarl/quantsphere-terminal"><img src="assets/quantsphere.webp" width="100%" alt="QuantSphere Terminal: option prices and risk, on live market data"></a><br>C++20 engine driven from Python: options pricing, volatility surfaces, Kalman filtering, portfolios. 88 checks against known results. <b><a href="https://github.com/GeneralTradingSarl/quantsphere-terminal">Read the code</a></b></td>
 </tr>
+<tr>
+<td valign="top"><a href="https://github.com/GeneralTradingSarl/everagree"><img src="assets/everagree.webp" width="100%" alt="Everagree: find where your team plans two different things"></a><br>Reads WhatsApp, Slack and email exports. 20,000 generated conversations, 19,665 contradictions, all found, none invented. <b><a href="https://github.com/GeneralTradingSarl/everagree">See the tour in pictures</a></b></td>
+<td valign="top"><a href="https://www.youtube.com/watch?v=JsaRuXOcyl0"><img src="assets/film.webp" width="100%" alt="Your office closes. The work goes on. A 50 second film"></a><br>One night, from 9:47 pm to 8:00 am: what gets answered, matched and repaired while nobody is at the desk. <b><a href="https://www.youtube.com/watch?v=JsaRuXOcyl0">Watch the film</a></b></td>
+</tr>
 </table>
 
-Visitward and Everpaid run on made-up companies today: no real company uses them yet. The first one gets a setup done together, step by step.
+Visitward, Everpaid and Everagree run on made-up companies today: no real company uses them yet. The first one gets a setup done together, step by step.
 
 ## Delivered and running
 
