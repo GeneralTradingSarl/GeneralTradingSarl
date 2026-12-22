@@ -14,7 +14,7 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 |---|---|---|
 | Customers write in the evening and nobody answers before morning | An answer in seconds, and the visit booked at a time your team can reach | [Visitward](https://visitward.netlify.app) |
 | You sort the bank statement line by line to see who paid | Payments matched to invoices, and polite reminders you approve | [Everpaid](https://github.com/GeneralTradingSarl/everpaid) |
-| Your online shop must take Stripe, mobile money, or both | One checkout, with escrow and disputes when you need them | [Kolaroute](https://kolaroute.vercel.app/connexion#demo) |
+| Your online shop must take Stripe, mobile money, or both | One checkout, with escrow and disputes when you need them | [Kolaroute](https://kolaroute.netlify.app/connexion#demo) |
 | Two people on your team are planning two different times | Both sentences side by side, one decision, one plan everyone confirms | [Everagree](https://github.com/GeneralTradingSarl/everagree) |
 | You want Claude or another AI to work with your tools, safely | An MCP server with limits written in code, not in a prompt | [OmniMail](https://github.com/GeneralTradingSarl/OmniMail-mcp) |
 | You have a trading idea and need it to run by itself | An Expert Advisor, an indicator or a bot, with its source code | [Trading work](#trading-and-quantitative-systems) |
@@ -27,7 +27,7 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 <td width="50%" valign="top"><a href="https://github.com/GeneralTradingSarl/everpaid"><img src="assets/everpaid.webp" width="100%" alt="Everpaid: know who paid, and who still owes you"></a><br>For QuickBooks, Xero, Stripe and bank statements. 33,407 simulated payments, 19,543 approved alone, none wrong. 161 tests. <b><a href="https://github.com/GeneralTradingSarl/everpaid">See the tour in pictures</a></b></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://kolaroute.vercel.app/connexion#demo"><img src="assets/kolaroute.webp" width="100%" alt="Kolaroute: sell online, and get paid the local way"></a><br>Marketplace with sellers, couriers, escrow and full landed cost before payment, in French and English. 914 automated checks. <b><a href="https://kolaroute.vercel.app/connexion#demo">Try it in one click</a></b> · <a href="https://github.com/GeneralTradingSarl/kolaroute">20 screens</a></td>
+<td valign="top"><a href="https://kolaroute.netlify.app/connexion#demo"><img src="assets/kolaroute.webp" width="100%" alt="Kolaroute: sell online, and get paid the local way"></a><br>Marketplace with sellers, couriers, escrow and full landed cost before payment, in French and English. 914 automated checks. <b><a href="https://kolaroute.netlify.app/connexion#demo">Try it in one click</a></b> · <a href="https://github.com/GeneralTradingSarl/kolaroute">20 screens</a></td>
 <td valign="top"><a href="https://github.com/GeneralTradingSarl/OmniMail-mcp"><img src="assets/omnimail.webp" width="100%" alt="OmniMail MCP: every inbox you have, in one question to Claude"></a><br>Open source MCP server: search, triage, follow-ups and drafts across Gmail and IMAP, encrypted on your computer. 31 tools, 54 tests. <b><a href="https://www.npmjs.com/package/omnimail-mcp">Install from npm</a></b></td>
 </tr>
 <tr>
