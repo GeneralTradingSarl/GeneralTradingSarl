@@ -49,7 +49,7 @@ Visitward, Everpaid and Everagree run on made-up companies today: no real compan
 | [**Praxis Academy**](https://praxisacademy.xyz), a trading academy | Live, with a mobile money paywall | 184 written lessons, 72 narrated stages, 17 kinds of exercises, all in two languages |
 | [**Aptus**](https://aptus-tableau.vercel.app), a blackboard an AI can read | Live | The AI reads every fraction, exponent and solid edge from the board's data, never from a photograph |
 | **paiements-bj**, three mobile money APIs in one module | Private, proven against the MTN and QoSIC sandboxes | 251 tests and 24 documented pitfalls, seven of them in no official documentation |
-| **Team coordination platform** that flags contradictions | Delivered, client under NDA | It stopped inventing conflicts once each decision carried the event it belongs to |
+| [**Team coordination platform**](https://github.com/GeneralTradingSarl/ai-coordination-arbiter) with an AI arbiter that flags contradictions | Delivered to a client, shown in pictures | It stopped inventing conflicts once each decision carried the event it belongs to |
 | **Deriv options bot**, driven from Telegram | Delivered | Stakes are sized from the payout the broker really quotes, not from an assumed 100% |
 
 ## Trading and quantitative systems
