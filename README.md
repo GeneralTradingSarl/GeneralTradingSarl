@@ -12,7 +12,7 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 
 | If this happens to you | What you get | See it |
 |---|---|---|
-| Customers write in the evening and nobody answers before morning | An answer in seconds, and the visit booked at a time your team can reach | [Visitward](https://visitward.vercel.app) |
+| Customers write in the evening and nobody answers before morning | An answer in seconds, and the visit booked at a time your team can reach | [Visitward](https://visitward.netlify.app) |
 | You sort the bank statement line by line to see who paid | Payments matched to invoices, and polite reminders you approve | [Everpaid](https://github.com/GeneralTradingSarl/everpaid) |
 | Your online shop must take Stripe, mobile money, or both | One checkout, with escrow and disputes when you need them | [Kolaroute](https://kolaroute.vercel.app/connexion#demo) |
 | Two people on your team are planning two different times | Both sentences side by side, one decision, one plan everyone confirms | [Everagree](https://github.com/GeneralTradingSarl/everagree) |
@@ -23,7 +23,7 @@ Freelance engineer since 2023, in Benin, working remotely worldwide in English a
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://visitward.vercel.app"><img src="assets/visitward.webp" width="100%" alt="Visitward: every enquiry answered, even at 9:47 pm"></a><br>Answers texts, web forms and missed calls for home services companies, and books the visit that fits the route. 100 tests. <b><a href="https://visitward.vercel.app">Write to it like a customer</a></b> · <a href="https://github.com/GeneralTradingSarl/visitward">tour</a></td>
+<td width="50%" valign="top"><a href="https://visitward.netlify.app"><img src="assets/visitward.webp" width="100%" alt="Visitward: every enquiry answered, even at 9:47 pm"></a><br>Answers texts, web forms and missed calls for home services companies, and books the visit that fits the route. 100 tests. <b><a href="https://visitward.netlify.app">Write to it like a customer</a></b> · <a href="https://github.com/GeneralTradingSarl/visitward">tour</a></td>
 <td width="50%" valign="top"><a href="https://github.com/GeneralTradingSarl/everpaid"><img src="assets/everpaid.webp" width="100%" alt="Everpaid: know who paid, and who still owes you"></a><br>For QuickBooks, Xero, Stripe and bank statements. 33,407 simulated payments, 19,543 approved alone, none wrong. 161 tests. <b><a href="https://github.com/GeneralTradingSarl/everpaid">See the tour in pictures</a></b></td>
 </tr>
 <tr>
