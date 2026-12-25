@@ -1,4 +1,4 @@
-<a href="https://ismael-portfolio-liard.vercel.app/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="100%" alt="Your office closes. The work goes on. At 9:47 pm a customer writes and the visit is booked, at 2:10 am a payment finds its invoice, at 4:30 am a stopped workflow is reported, at 8:00 am only the doubts are left to decide."></picture></a>
+<a href="https://ismael-ladjohounlou.netlify.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="100%" alt="Your office closes. The work goes on. At 9:47 pm a customer writes and the visit is booked, at 2:10 am a payment finds its invoice, at 4:30 am a stopped workflow is reported, at 8:00 am only the doubts are left to decide."></picture></a>
 
 # Ismaël Ladjohounlou
 
@@ -6,7 +6,7 @@
 
 Freelance engineer since 2023, in Benin, working remotely worldwide in English and French.
 
-**[Watch the 50 second film](https://www.youtube.com/watch?v=JsaRuXOcyl0)** · **[Email me](mailto:general.trading.bot.2025@gmail.com)** · **[Hire me on Upwork](https://www.upwork.com/freelancers/~01498331f7c7800fc0)** · **[LinkedIn](https://www.linkedin.com/in/ismaelladjohounlou)** · **[Portfolio](https://ismael-portfolio-liard.vercel.app/en)**
+**[Watch the 50 second film](https://www.youtube.com/watch?v=JsaRuXOcyl0)** · **[Email me](mailto:general.trading.bot.2025@gmail.com)** · **[Hire me on Upwork](https://www.upwork.com/freelancers/~01498331f7c7800fc0)** · **[LinkedIn](https://www.linkedin.com/in/ismaelladjohounlou)** · **[Portfolio](https://ismael-ladjohounlou.netlify.app)**
 
 ## What can I take off your hands?
 
